@@ -1,0 +1,71 @@
+# Module Progress Log
+# Track what's done, what's in progress, what's blocked.
+
+## Module 01 — DB Normalisation (Week 1-2)
+Status: NOT STARTED
+- [ ] Create broken_table.sql seed file
+- [ ] Create 001_initial_schema.sql (solution)
+- [ ] Create 002_indexes.sql
+- [ ] Verify schema in Supabase dashboard
+- [ ] Run /scaffold-module 01
+
+## Module 02 — PHP + PDO (Week 3-4)
+Status: NOT STARTED
+- [ ] backend/config/db.php
+- [ ] backend/index.php (entry + CORS)
+- [ ] backend/routes/api.php
+- [ ] backend/controllers/PatientController.php (CRUD)
+- [ ] Test all endpoints with Postman/curl
+- [ ] Run /scaffold-module 02
+
+## Module 03 — REST API Design (Week 5-6)
+Status: NOT STARTED
+- [ ] Add routing (simple regex router)
+- [ ] DoctorController.php
+- [ ] ReferralController.php
+- [ ] Proper HTTP status codes throughout
+- [ ] JSON error envelope on all paths
+- [ ] Run /scaffold-module 03
+
+## Module 04 — Auth + JWT (Week 7-8)
+Status: NOT STARTED
+- [ ] users table migration
+- [ ] AuthController.php (register, login)
+- [ ] middleware/AuthMiddleware.php
+- [ ] Role-based route protection
+- [ ] Run /scaffold-module 04
+
+## Module 05 — React Fundamentals (Week 9-10)
+Status: NOT STARTED
+- [ ] Vite project setup
+- [ ] frontend/src/api/client.js
+- [ ] Login page component
+- [ ] PatientRegister form
+- [ ] Basic CSS styling
+- [ ] Run /scaffold-module 05
+
+## Module 06 — API Integration (Week 11-12)
+Status: NOT STARTED
+- [ ] PatientList with fetch + loading/error states
+- [ ] PatientForm (create + update)
+- [ ] Delete confirmation
+- [ ] DoctorList
+- [ ] ReferralList per patient
+- [ ] Run /scaffold-module 06
+
+## Module 07 — System Integration (Week 13-14)
+Status: NOT STARTED
+- [ ] PrivateRoute component
+- [ ] Role-based UI rendering (admin vs doctor vs receptionist)
+- [ ] Full flow: login → dashboard → CRUD
+- [ ] Frontend + backend validation in sync
+- [ ] Run /scaffold-module 07
+
+## Module 08 — Deployment + Polish (Week 15-16)
+Status: NOT STARTED
+- [ ] CORS hardened for production domain
+- [ ] Input sanitization audit
+- [ ] React production build config
+- [ ] PHP deployment docs
+- [ ] README with full setup instructions
+- [ ] Run /scaffold-module 08

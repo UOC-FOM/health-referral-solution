@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git:*)",
+      "Bash(mkdir:*)",
+      "Bash(cp:*)",
+      "Bash(npm:*)",
+      "Bash(php:*)",
+      "Bash(composer:*)",
+      "Read(*)",
+      "Write(*)"
+    ]
+  },
+  "model": "claude-opus-4-5"
+}
