@@ -2,21 +2,21 @@
 # Track what's done, what's in progress, what's blocked.
 
 ## Module 01 — DB Normalisation (Week 1-2)
-Status: NOT STARTED
-- [ ] Create broken_table.sql seed file
-- [ ] Create 001_initial_schema.sql (solution)
-- [ ] Create 002_indexes.sql
-- [ ] Verify schema in Supabase dashboard
-- [ ] Run /scaffold-module 01
+Status: COMPLETE (v0.1-schema)
+- [x] Create broken_table.sql seed file
+- [x] Create 001_initial_schema.sql (solution)
+- [x] Create 002_indexes.sql
+- [x] Verify schema in Supabase dashboard
+- [x] Run /scaffold-module 01
 
 ## Module 02 — PHP + PDO (Week 3-4)
-Status: NOT STARTED
-- [ ] backend/config/db.php
-- [ ] backend/index.php (entry + CORS)
-- [ ] backend/routes/api.php
-- [ ] backend/controllers/PatientController.php (CRUD)
-- [ ] Test all endpoints with Postman/curl
-- [ ] Run /scaffold-module 02
+Status: COMPLETE (v0.2-php-crud)
+- [x] backend/config/db.php
+- [x] backend/index.php (entry + CORS)
+- [x] backend/routes/api.php
+- [x] backend/controllers/PatientController.php (CRUD)
+- [x] Test all endpoints with curl
+- [x] Run /scaffold-module 02
 
 ## Module 03 — REST API Design (Week 5-6)
 Status: NOT STARTED

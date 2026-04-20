@@ -59,9 +59,9 @@ psql $SUPABASE_DB_URL -f database/migrations/001_initial_schema.sql
 
 ## Active Module
 <!-- UPDATE THIS EVERY 2 WEEKS -->
-Current: Module 01 — DB Normalisation (Week 1–2)
-Status: IN PROGRESS
-Next action: Build normalized schema, then /scaffold-module 01
+Current: Module 02 — PHP + PDO CRUD (Week 3–4)
+Status: COMPLETE
+Next action: Start Module 03 — REST API Design (DoctorController, ReferralController)
 
 ## Git Tags (solution milestones)
 - v0.1-schema → Module 01 complete
