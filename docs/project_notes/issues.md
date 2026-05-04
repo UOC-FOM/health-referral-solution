@@ -19,13 +19,13 @@ Status: COMPLETE (v0.2-php-crud)
 - [x] Run /scaffold-module 02
 
 ## Module 03 — REST API Design (Week 5-6)
-Status: NOT STARTED
-- [ ] Add routing (simple regex router)
-- [ ] DoctorController.php
-- [ ] ReferralController.php
-- [ ] Proper HTTP status codes throughout
-- [ ] JSON error envelope on all paths
-- [ ] Run /scaffold-module 03
+Status: COMPLETE (v0.3-rest-api)
+- [x] Add routing (simple regex router — nested route before generic patients/{id})
+- [x] DoctorController.php (index, show, store, update, destroy — phones via ARRAY_AGG + transaction)
+- [x] ReferralController.php (index, show, store, update, byPatient — JOIN patients + doctors)
+- [x] Proper HTTP status codes throughout (201 on create, 422 on invalid enum, 404 on missing)
+- [x] JSON error envelope on all paths
+- [x] Run /scaffold-module 03
 
 ## Module 04 — Auth + JWT (Week 7-8)
 Status: NOT STARTED
