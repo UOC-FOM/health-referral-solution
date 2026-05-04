@@ -2,6 +2,7 @@
 .env.local
 CLAUDE.local.md
 docs/project_notes/key_facts.md
+database/admin/
 .mcp.json
 /backend/vendor/
 /frontend/node_modules/

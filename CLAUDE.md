@@ -59,9 +59,9 @@ psql $SUPABASE_DB_URL -f database/migrations/001_initial_schema.sql
 
 ## Active Module
 <!-- UPDATE THIS EVERY 2 WEEKS -->
-Current: Module 02 — PHP + PDO CRUD (Week 3–4)
-Status: COMPLETE
-Next action: Start Module 03 — REST API Design (DoctorController, ReferralController)
+Current: Module 03 — REST API Design (Week 5–6)
+Status: COMPLETE (v0.3-rest-api)
+Next action: Start Module 04 — Auth + JWT (AuthController, AuthMiddleware, users migration)
 
 ## Git Tags (solution milestones)
 - v0.1-schema → Module 01 complete
